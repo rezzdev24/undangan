@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Undangan Pernikahan</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HALAMAN PEMBUKA -->
+    <section id="cover">
+        <div class="overlay">
+            <div class="container text-center">
+                <h4>THE WEDDING OF</h4>
+
+                <h1 class="display-1">Rizky & Aisyah</h1>
+
+                <p>Sabtu, 20 Juni 2027</p>
+
+                <button class="btn btn-gold"
+                        onclick="bukaUndangan()">
+                    Buka Undangan
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ISI UNDANGAN -->
+    <main id="undangan" style="display: none;">
+
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+
+                <a class="navbar-brand" href="#home">
+                    R & A
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse"
+                     id="navbarMenu">
+
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#mempelai">
+                                Mempelai
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#acara">
+                                Acara
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#galeri">
+                                Galeri
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- HOME -->
+        <section id="home" class="section text-center">
+            <div class="container">
+
+                <h2>Assalamu'alaikum Wr. Wb.</h2>
+
+                <p>
+                    Dengan memohon rahmat dan ridho Allah SWT,
+                    kami bermaksud mengundang Bapak/Ibu/Saudara/i
+                    untuk menghadiri acara pernikahan kami.
+                </p>
+
+                <h1>Rizky & Aisyah</h1>
+
+            </div>
+        </section>
+
+        <!-- MEMPELAI -->
+        <section id="mempelai" class="section">
+            <div class="container text-center">
+
+                <h2 class="mb-5">Kedua Mempelai</h2>
+
+                <div class="row align-items-center">
+
+                    <div class="col-md-5">
+                        <img src="gambar/pria.jpg"
+                             class="foto-mempelai">
+
+                        <h3>Rizky Pratama</h3>
+                        <p>Putra dari Bapak Ahmad dan Ibu Siti</p>
+                    </div>
+
+                    <div class="col-md-2">
+                        <h1>&</h1>
+                    </div>
+
+                    <div class="col-md-5">
+                        <img src="gambar/wanita.jpg"
+                             class="foto-mempelai">
+
+                        <h3>Aisyah Putri</h3>
+                        <p>Putri dari Bapak Hasan dan Ibu Aminah</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ACARA -->
+        <section id="acara" class="section">
+            <div class="container text-center">
+
+                <h2 class="mb-4">Waktu dan Tempat</h2>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+                        <div class="card p-4">
+                            <h3>Akad Nikah</h3>
+                            <p>Sabtu, 20 Juni 2027</p>
+                            <p>08.00 - 10.00 WIB</p>
+                            <p>Gedung Serbaguna</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card p-4">
+                            <h3>Resepsi</h3>
+                            <p>Sabtu, 20 Juni 2027</p>
+                            <p>11.00 - 15.00 WIB</p>
+                            <p>Gedung Serbaguna</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <h3 class="mt-5">Menuju Hari Bahagia</h3>
+                <div id="countdown"></div>
+
+            </div>
+        </section>
+
+        <!-- GALERI -->
+        <section id="galeri" class="section">
+            <div class="container text-center">
+
+                <h2 class="mb-4">Galeri Foto</h2>
+
+                <div class="row g-3">
+
+                    <div class="col-md-4">
+                        <img src="gambar/galeri1.jpg"
+                             class="img-fluid rounded">
+                    </div>
+
+                    <div class="col-md-4">
+                        <img src="gambar/galeri2.jpg"
+                             class="img-fluid rounded">
+                    </div>
+
+                    <div class="col-md-4">
+                        <img src="gambar/galeri3.jpg"
+                             class="img-fluid rounded">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- UCAPAN -->
+        <section class="section">
+            <div class="container text-center">
+
+                <h2>Ucapan dan Doa</h2>
+
+                <div class="mx-auto" style="max-width: 500px;">
+
+                    <input type="text"
+                           id="nama"
+                           class="form-control mb-3"
+                           placeholder="Nama tamu">
+
+                    <textarea id="pesan"
+                              class="form-control mb-3"
+                              placeholder="Tulis ucapan dan doa"></textarea>
+
+                    <button class="btn btn-gold"
+                            onclick="kirimUcapan()">
+                        Kirim Ucapan
+                    </button>
+
+                    <div id="hasilUcapan" class="mt-4"></div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="text-center p-4">
+            <h3>Rizky & Aisyah</h3>
+            <p>Terima kasih atas doa dan kehadirannya.</p>
+        </footer>
+
+    </main>
+
+    <audio id="musik" loop>
+        <source src="musik/wedding.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

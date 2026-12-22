@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
+body {
+    background-color: #fff8ee;
+    color: #503c2d;
+    font-family: 'Playfair Display', serif;
+}
+
+#cover {
+    height: 100vh;
+    background-image: url('gambar/background.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.overlay {
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.btn-gold {
+    background-color: #b58b4a;
+    color: white;
+    border-radius: 30px;
+    padding: 12px 25px;
+}
+
+.btn-gold:hover {
+    background-color: #96713a;
+    color: white;
+}
+
+.navbar {
+    background-color: #6b4f36;
+}
+
+.section {
+    padding: 80px 20px;
+}
+
+.foto-mempelai {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #b58b4a;
+    margin-bottom: 20px;
+}
+
+.card {
+    background-color: #fffdf8;
+    border: 1px solid #d8c3a5;
+    border-radius: 20px;
+}
+
+#countdown {
+    font-size: 25px;
+    font-weight: bold;
+    color: #96713a;
+}
+
+footer {
+    background-color: #6b4f36;
+    color: white;
+}
